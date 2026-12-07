@@ -1,4 +1,4 @@
-# 🏠 King County House Sales — Exploratory Data Analysis (EDA)
+## 🏠 King County House Sales — Exploratory Data Analysis (EDA)
 
 
 ## 📌 Project Overview
